@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BBB",
+  "PPP",
+  "PBP"
+ ],
+ "key": {
+  "B": {
+   "item": "utilidades:barra_excesso"
+  },
+  "P": {
+   "item": "minecraft:paper"
+  }
+ },
+ "result": {
+  "id": "utilidades:receptaculo",
+  "count": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PSP",
+  "SCS",
+  "PSP"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:piston"
+  },
+  "S": {
+   "item": "minecraft:stone"
+  },
+  "C": {
+   "item": "minecraft:chest"
+  }
+ },
+ "result": {
+  "id": "utilidades:maquina",
+  "count": 1
+ }
+}

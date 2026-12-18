@@ -1,0 +1,13 @@
+UTILIDADES ÚTEIS - como gerar o .jar (NeoForge 1.21.1)
+
+Pelo GitHub (sem instalar nada):
+1. Crie uma conta e um repositório em github.com.
+2. Envie todo o conteúdo deste zip (inclusive a pasta .github).
+3. Abra a aba Actions, espere o "build" terminar e baixe "utilidades-jar".
+
+No PC: instale o JDK 21 e o Gradle 8.14 e rode: gradle build
+
+Coloque o .jar, o Curios e (se quiser) o JEI na pasta mods.
+Teclas (mude em Controles): B = mochila de receptáculo, V = mochila de confirmador,
+N + Espaço = subir voando, P = compartimento (aperte P de novo para trocar de página).
+Em servidor, use allow-flight=true para o voo da Máquina não dar kick.

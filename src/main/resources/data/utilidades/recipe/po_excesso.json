@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AAA",
+  "AGA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "utilidades:po_areia"
+  },
+  "G": {
+   "item": "minecraft:gunpowder"
+  }
+ },
+ "result": {
+  "id": "utilidades:po_excesso",
+  "count": 1
+ }
+}
