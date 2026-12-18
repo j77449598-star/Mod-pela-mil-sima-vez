@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="utilidades"
+version="1.0.0"
+displayName="Utilidades ÚTEIS"
+[[dependencies.utilidades]]
+modId="curios"
+type="required"
+versionRange="[9,)"
+ordering="AFTER"
+side="BOTH"

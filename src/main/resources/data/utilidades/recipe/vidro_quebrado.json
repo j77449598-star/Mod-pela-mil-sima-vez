@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CC",
+  "CC"
+ ],
+ "key": {
+  "C": {
+   "item": "utilidades:caco_vidro"
+  }
+ },
+ "result": {
+  "id": "utilidades:vidro_quebrado",
+  "count": 1
+ }
+}
